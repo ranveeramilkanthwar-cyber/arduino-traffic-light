@@ -1,0 +1,23 @@
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Arduino Build Outputs
+*.hex
+*.elf
+*.bin
+*.eep
+*.lst
+*.map
+*.sym
+build/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+temp/
